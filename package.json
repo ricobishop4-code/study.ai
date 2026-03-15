@@ -1,0 +1,1 @@
+{\n  "dependencies": {\n    "react": "^18.0.0",\n    "react-native": "^0.68.0",\n    "expo": "^46.0.0",\n    "@react-navigation/native": "^6.0.0",\n    "@react-navigation/stack": "^6.0.0",\n    "axios": "^0.25.0",\n    "zustand": "^3.6.0"\n  },\n  "devDependencies": {\n    "typescript": "^4.0.0",\n    "@types/react": "^17.0.0",\n    "@types/react-native": "^0.66.0"\n  }\n}
